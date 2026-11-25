@@ -365,3 +365,53 @@ h3 {
   color: #46564b;
   font-size: 0.875rem;
 }
+/* --- Sezione Notizie da Torino (Home) --- */
+.news-box {
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+  max-width: 48rem;
+  border: 1px solid #b7c0b7;
+  border-radius: 0.75rem;
+  background: #ffffff;
+}
+
+.news-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.news-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e6e2d8;
+}
+
+.news-list li:first-child {
+  padding-top: 0;
+}
+
+.news-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.news-date {
+  display: block;
+  color: #46564b;
+  font-size: 0.875rem;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+
+.news-link {
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.news-source {
+  margin-bottom: 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid #d8d2c5;
+  color: #46564b;
+  font-size: 0.875rem;
+}

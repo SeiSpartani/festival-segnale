@@ -41,3 +41,15 @@
 * **Errore `400 (Bad Request)` nella chiamata API Open-Meteo:**
 * *Problema:* Durante il copia-incolla dell'URL di Open-Meteo in `info.js`, la sequenza `¤t=` è stata interpretata come l'entità HTML del simbolo `¤` (`%C2%A4`), causando il rifiuto della richiesta da parte del server.
 * *Soluzione:* Sostituita la concatenazione manuale dell'URL con l'oggetto `URLSearchParams` per codificare i parametri in modo sicuro.
+
+
+
+**25/11/2026**
+
+* **Struttura, stile e responsive (`style.css`):** Corretto il selettore universale `*`, personalizzati colori e spaziature, integrato il font web **Redaction 35** per titoli e logo, reso il menu di navigazione responsive (in colonna sotto 600 px, in riga da 600 px in su), ancorata l'intestazione in modalità `sticky` e configurata la griglia eventi a 1, 2 e 3 colonne.
+
+* **Pagina *Info e luoghi* (`info.html`, `info.js`):** Creata la nuova pagina con la galleria fotografica Swiper 14.4.0, la mappa interattiva uMap, l'elenco delle tre sedi torinesi con rimandi a Google Maps e il riquadro *Meteo a Torino adesso* alimentato dall'API pubblica Open-Meteo.
+
+* **Modello dati e programma dinamico (`dati/SCHEMA.md`, `programma.html`, `programma.js`):** Redatta la scheda tecnica dei dati, convertiti i file JSON nei formati CSV `eventi.csv` e `sedi.csv` (6 eventi e 3 sedi) e sostituito l'HTML statico del programma con il caricamento dinamico via `fetch` e Papa Parse dai fogli Google pubblicati, includendo messaggi di stato e il fallback «Sede da definire».
+
+* **Notizie nella Home (`index.html`, `index.js`):** Aggiunta la sezione *Notizie da Torino* che legge il feed CSV pubblicato su Google Sheets tramite Papa Parse, mostrando fino a cinque articoli con data formattata in italiano, collegamento all'articolo originale e attribuzione ad ANSA Piemonte.S

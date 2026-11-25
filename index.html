@@ -9,6 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Redaction+35:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js" defer></script>
+  <script src="index.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenuto">Vai al contenuto</a>
@@ -47,6 +49,19 @@
         <li><strong>Cortile Comune:</strong> mostre e percorsi.</li>
       </ul>
       <p class="reading-text">Festival, sedi ed eventi sono inventati per questa esercitazione. Non rappresentano un evento reale.</p>
+    </section>
+
+    <section class="content-section" aria-labelledby="titolo-notizie">
+      <h2 id="titolo-notizie">Notizie da Torino</h2>
+      <p class="reading-text">Aggiornamenti dalla città che ospita il festival.</p>
+
+      <div class="news-box">
+        <p id="stato-notizie" role="status" aria-live="polite">Caricamento delle notizie in corso…</p>
+        <ul id="lista-notizie" class="news-list" hidden></ul>
+        <p class="news-source">
+          Notizie dal feed RSS di <a href="https://www.ansa.it/piemonte/" target="_blank" rel="noopener noreferrer">ANSA Piemonte</a>. I contenuti appartengono ad ANSA.
+        </p>
+      </div>
     </section>
   </main>
 
