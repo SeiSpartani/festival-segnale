@@ -415,3 +415,93 @@ h3 {
   color: #46564b;
   font-size: 0.875rem;
 }
+
+/* --- Griglia e schede delle sedi (Info e luoghi) --- */
+.venues-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.venues-grid[hidden] {
+  display: none;
+}
+
+@media (min-width: 600px) {
+  .venues-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .venues-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.venue-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid #b7c0b7;
+  border-radius: 0.75rem;
+  background: #ffffff;
+}
+
+.venue-card h4 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.venue-festival,
+.venue-address,
+.venue-directions {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.venue-events {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  border-top: 1px solid #d8d2c5;
+}
+
+.venue-events-title {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.venue-events-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.venue-events-list li {
+  margin-bottom: 0.35rem;
+}
+
+.venue-no-events {
+  margin: 0;
+  color: #46564b;
+  font-style: italic;
+}
+
+/* --- Mappa Leaflet (Info e luoghi) --- */
+#mappa-sedi,
+.leaflet-map {
+  width: 100%;
+  height: 24rem;
+  min-height: 360px;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #b7c0b7;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+#mappa-sedi[hidden],
+.leaflet-map[hidden] {
+  display: none;
+}
